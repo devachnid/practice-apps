@@ -18,6 +18,9 @@ It holds no data and nobody signs in to it; each app keeps its own sign-in.
       styles.css       all of the styling, colours at the top
       fonts/           Atkinson Hyperlegible Next, self-hosted (OFL)
       img/             the practice logo, as an SVG
+      favicon.svg      the tab icon: the logo's emblem on a white tile
+      favicon.ico      the same, for browsers that do not take an SVG icon
+      apple-touch-icon.png  the same, for a phone's home screen
     vercel.json        the response headers (see below)
 
 There is no build step and no JavaScript.
