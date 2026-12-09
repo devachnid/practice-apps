@@ -6,7 +6,7 @@ It holds no data and nobody signs in to it; each app keeps its own sign-in.
 
 | App | Address | Runs on |
 |---|---|---|
-| Shift Central | `shiftcentral.ashgrovemedicalgroup.app` (not open yet) | the VPS |
+| Shift Central | `shiftcentral.ashgrovemedicalgroup.app` | the VPS |
 | GP Rota | `rota.ashgrovemedicalgroup.app` | the VPS |
 | Practice HR | `hr.ashgrovemedicalgroup.app` | the VPS |
 | Care navigation simulator | `carenav.ashgrovemedicalgroup.app` | Vercel |
@@ -25,18 +25,19 @@ There is no build step and no JavaScript.
 ## Changing a card
 
 Each app is one `<li>` in `public/index.html`: a name, a line saying what it is
-for, the address shown in small type, and the `href` the card links to. The
-colour comes from the class: `sign-navy`, `sign-teal`, `sign-green` or
-`sign-blue`.
+for, the address shown in small type, and the `href` the card links to. Each
+card opens its app in a new window (`target="_blank"`). The colour comes from
+the class: `sign-navy`, `sign-teal`, `sign-green` or `sign-blue`.
 
-### Opening Shift Central
+### An app that is not open yet
 
-A card with no `href` is drawn as a dashed outline with a "Coming soon" tag.
-When Shift Central is live, in its block:
+A card with no `href` is drawn as a dashed outline, and nobody can follow it
+to a dead address. To add one, copy a card, take the `href` and `target` off
+its `<a>`, and put `<span class="sign-tag">Coming soon</span>` where the
+`<svg class="sign-arrow" …>` line is. Shift Central's card began this way.
 
-1. add `href="https://shiftcentral.ashgrovemedicalgroup.app/"` to the `<a>`;
-2. replace the `<span class="sign-tag">Coming soon</span>` line with the
-   `<svg class="sign-arrow" …>` line from any other card.
+When the app is live, put the `href` and `target` back and swap the tag for
+the arrow line from any other card.
 
 ## Preview
 
