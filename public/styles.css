@@ -210,7 +210,7 @@ h1 {
 }
 
 /* The address is a second line of reassurance, not the way in. On a phone
-   it is dropped so that all four signs fit on the first screen. */
+   it is dropped so that all the signs fit on the first screen. */
 @media (min-width: 30rem) {
   .sign-where { display: block; }
 }
@@ -244,6 +244,19 @@ h1 {
 .sign[href]:focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 3px;
+}
+
+/* The help site: not an app to sign in to, so an outline in ink rather than
+   a filled sign. It fills with the rule colour under the pointer. */
+.sign-help {
+  --sign: var(--ink);
+  background: transparent;
+  color: var(--ink);
+}
+
+.sign-help[href]:hover {
+  border-color: var(--ink);
+  background: color-mix(in srgb, var(--rule) 45%, transparent);
 }
 
 /* An app that is not open yet: no href, so no fill. The sign is an outline

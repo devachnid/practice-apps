@@ -32,6 +32,13 @@ for, the address shown in small type, and the `href` the card links to. Each
 card opens its app in a new window (`target="_blank"`). The colour comes from
 the class: `sign-navy`, `sign-teal`, `sign-green` or `sign-blue`.
 
+### The Help card
+
+The last card links to the staff help site, <https://help.ashgrovemedicalgroup.app>,
+which explains Shift Central and Practice HR step by step. It isn't an app to
+sign in to, so it is drawn as a solid outline in the ink colour (`sign-help`)
+rather than filled. It keeps the arrow and opens in a new window like the others.
+
 ### An app that is not open yet
 
 A card with no `href` is drawn as a dashed outline, and nobody can follow it
